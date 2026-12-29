@@ -9,6 +9,7 @@
  "backgrounds/Aizen",
  "backgrounds/Ambient 10",
  "backgrounds/Ambient 5",
+ "backgrounds/Ambient 6",
  "backgrounds/Ambient 7",
  "backgrounds/Ambient 8",
  "backgrounds/Ambient 9",
@@ -34,6 +35,7 @@
  "backgrounds/Eiffel Tower",
  "backgrounds/Elaina Blade",
  "backgrounds/Elfen Lied",
+ "backgrounds/Ermita De San Miguel Arcangel",
  "backgrounds/Eve",
  "backgrounds/Everyone Got Banned",
  "backgrounds/Final Fantasy Cursed",
@@ -85,6 +87,7 @@
  "backgrounds/Rika",
  "backgrounds/Ringmaster Background",
  "backgrounds/Sagrada Familia",
+ "backgrounds/Saint Paul Church",
  "backgrounds/Sakura Falls",
  "backgrounds/Sakura Tree",
  "backgrounds/Satokoandrika",
@@ -747,6 +750,7 @@
  "mega-kill/Tcoaal Rampage",
  "mega-kill/Viperr Mega Kill",
  "mega-kill/Waitureally Mega-Kill",
+ "mega-kill/Waitureally Mega-Kill New",
  "music/Bee Swarm Simulator Music",
  "music/Dark Carnival",
  "music/Silent Blue Music",
@@ -870,5 +874,6 @@
  "trees/Gray Trees",
  "trees/Grid Blocks Trees",
  "trees/Road Cone Trees",
- "wards/Aura 2012 Neokin Faierie"
+ "wards/Aura 2012 Neokin Faierie",
+ "wards/Centipedes Wards"
 ]
